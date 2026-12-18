@@ -1,0 +1,17 @@
+{
+  "name": "aut-n8n-make-zapier-orchestration",
+  "displayName": "Fault-Tolerant No-Code Workflows in n8n, Make, and Zapier (Thiết kế luồng No-Code chịu lỗi trên n8n, Make và Zapier)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-n8n-make-zapier-orchestration",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Fault-Tolerant No-Code Workflows in n8n, Make, and Zapier | Thiết kế luồng No-Code chịu lỗi trên n8n, Make và Zapier - Kiến trúc luồng tự động hóa no-code và low-code chuẩn production",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-n8n-make-zapier-orchestration (Thiết kế luồng No-Code chịu lỗi trên n8n, Make và Zapier) to my current task",
+    "Validate inputs and checklist for aut-n8n-make-zapier-orchestration"
+  ]
+}
